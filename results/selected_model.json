@@ -1,0 +1,8 @@
+{
+    "model_id": "DNN_A",
+    "model_name": "PyTorch DNN",
+    "experiment": "A",
+    "model_type": "pytorch",
+    "validation_macro_f1": 0.7817275317275317,
+    "validation_accuracy": 0.823170731707317
+}

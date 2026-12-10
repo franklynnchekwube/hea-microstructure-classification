@@ -1,0 +1,10 @@
+# Used by ENGR_501_Self_Defined_Project.ipynb
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.2
+matplotlib>=3.7
+torch>=2.1
+joblib>=1.3
+ipython>=8.0
+jupyter>=1.0

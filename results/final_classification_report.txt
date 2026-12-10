@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+         BCC     0.8525    0.7222    0.7820        72
+         FCC     0.5909    0.6190    0.6047        21
+ Mixed/Other     0.7607    0.8318    0.7946       107
+
+    accuracy                         0.7700       200
+   macro avg     0.7347    0.7243    0.7271       200
+weighted avg     0.7759    0.7700    0.7701       200
